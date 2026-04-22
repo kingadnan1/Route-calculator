@@ -1,0 +1,27 @@
+{
+  "name": "desktop-task-sticker",
+  "version": "1.0.0",
+  "description": "Always-on-top minimalist desktop task sticker with Outlook email drag-and-drop.",
+  "main": "src/main.js",
+  "scripts": {
+    "start": "electron .",
+    "dist": "electron-builder --win nsis"
+  },
+  "devDependencies": {
+    "electron": "^31.0.0",
+    "electron-builder": "^24.13.3"
+  },
+  "build": {
+    "appId": "com.desktop.tasksticker",
+    "productName": "Task Sticker",
+    "files": [
+      "src/**/*",
+      "package.json"
+    ],
+    "win": {
+      "target": [
+        "nsis"
+      ]
+    }
+  }
+}
