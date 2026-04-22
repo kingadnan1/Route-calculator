@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="sl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Task Sticker</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <main class="app">
+      <header class="titlebar">
+        <div class="window-dot"></div>
+        <h1>Opravila</h1>
+        <p class="sub">Outlook mail → spusti tukaj</p>
+      </header>
+
+      <section id="dropZone" class="drop-zone" aria-label="Drop območje za mail">
+        <p>Povleci e-mail iz Outlooka sem</p>
+      </section>
+
+      <form id="taskForm" class="task-form">
+        <input id="taskInput" type="text" placeholder="Novo opravilo..." maxlength="180" />
+        <button type="submit">Dodaj</button>
+      </form>
+
+      <ul id="taskList" class="task-list" aria-live="polite"></ul>
+    </main>
+
+    <script src="./renderer.js"></script>
+  </body>
+</html>
